@@ -1,0 +1,7 @@
+module github.com/hft/matching-engine
+
+go 1.26
+
+require (
+	golang.org/x/sys v0.43.0
+)
